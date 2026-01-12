@@ -13,5 +13,5 @@ return {
       -- Enable transparency. Useful if e.g. terminal is also transparent.
       vim.cmd.hi "Normal guibg=NONE ctermbg=NONE"
     end
-  }
+  },
 }

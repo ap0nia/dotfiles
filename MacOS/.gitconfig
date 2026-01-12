@@ -1,9 +1,18 @@
 [user]
-email = ap0nia.dev@gmail.com
-name = Aponia
+  email = ap0nia.dev@gmail.com
+  name = ap0nia
 
 [core]
 editor = nvim
 
 [init]
 defaultBranch = main
+
+[commit]
+  gpgsign = true
+
+[gpg]
+  format = ssh
+
+[gpg.ssh]
+  defaultKeyCommand = ssh-add -L
