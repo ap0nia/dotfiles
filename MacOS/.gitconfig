@@ -1,9 +1,2 @@
-[user]
-email = ap0nia.dev@gmail.com
-name = Aponia
-
 [core]
-editor = nvim
-
-[init]
-defaultBranch = main
+  editor = nvim

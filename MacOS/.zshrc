@@ -1,39 +1,29 @@
-#------------------------------------------------------------------------------------
-# Homebrew.
-#------------------------------------------------------------------------------------
-eval "$(/opt/homebrew/bin/brew shellenv)"
+eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 
-#------------------------------------------------------------------------------------
-# Rust programs and environment initialization.
-#------------------------------------------------------------------------------------
-
-. "$HOME/.cargo/env"
-
-# Set the colors used by `ls` (and `lsd`).
-eval "$(coreutils dircolors ~/.config/dircolors/catppuccin-macchiato.dircolors)"
-
-# Initialize fnm (fast-node-manager, a Node.js version manager.
-eval "$(fnm env --use-on-cd)"
-
-# Initialize all plugins managed by the shell plugin manager.
-eval "$(sheldon source)"
-
-# Initialize Starship prompt.
 eval "$(starship init zsh)"
 
+eval "$(sheldon source)"
 
-#------------------------------------------------------------------------------------
-# Aliases.
-#------------------------------------------------------------------------------------
+export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 
-# Always use LSDeluxe.
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home
+
+export ANDROID_HOME=$HOME/Library/Android/sdk
+
+export PATH=$PATH:$ANDROID_HOME/emulator
+
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+
 alias ls=lsd
 
-#------------------------------------------------------------------------------------
-# Run on initialization.
-#------------------------------------------------------------------------------------
-
 bindkey -v
+
 autoload -Uz compinit
+
 compinit
+
 fastfetch
+export PATH="/opt/homebrew/opt/postgresql@18/bin:$PATH"
+
+# Created by `pipx` on 2026-02-13 16:36:23
+export PATH="$PATH:/Users/aponia/.local/bin"

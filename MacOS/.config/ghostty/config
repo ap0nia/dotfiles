@@ -1,0 +1,5 @@
+cursor-style = block
+shell-integration-features = no-cursor
+theme = Catppuccin mocha
+background-opacity = 0.9
+background-opacity-cells = true

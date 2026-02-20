@@ -1,3 +1,4 @@
 return {
-  'mattn/emmet-vim'
+  "mattn/emmet-vim",
+  commit = "3fb2f63"
 }

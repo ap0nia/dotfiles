@@ -1,17 +1,21 @@
 return {
-  'akinsho/bufferline.nvim',
+  "akinsho/bufferline.nvim",
 
-  version = "*",
+  dependencies = {
+    "nvim-tree/nvim-web-devicons"
+  },
 
-  dependencies = 'nvim-tree/nvim-web-devicons',
+  after = {
+    "catppuccin"
+  },
 
   opts = function()
     return {
       options = {
-        separator_style = 'slant',
-        mode = 'tabs'
+        separator_style = "slant",
+        mode = "tabs"
       },
-      highlights = require("catppuccin.groups.integrations.bufferline").get()
+      highlights = require("catppuccin.special.bufferline").get_theme()
     }
   end
 }
